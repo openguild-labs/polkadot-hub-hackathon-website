@@ -46,7 +46,7 @@ const cards = [
   {
     image: "/images/Computer.webp",
     alt: "First Hackathon",
-    title: "The First Hackathon on Polkadot Hub",
+    title: "The First Solidity Hackathon on Polkadot Hub",
     description: String.raw`\ Polkadot's Native Smart Contract Layer`,
   },
   {

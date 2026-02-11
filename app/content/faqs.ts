@@ -5,15 +5,14 @@ export interface FAQItem {
 
 export const faqs: FAQItem[] = [
   {
-    label: "What is Polkadot Hub?",
-    content: `Polkadot Hub—a dedicated, unified chain that enables permissionless smart contract deployment and is EVM-compatible, allowing developers to deploy Solidity smart contracts directly on Polkadot for the first time. It consolidates core system functions—DOT token, staking, governance, bridges—into one streamlined environment.
+    label: "What is PVM / PVM track?",
+    content: `PVM stands for Polkadot Virtual Machine. The PVM track is for projects that use Polkadot-native capabilities beyond standard EVM usage, such as:
 
-Your application on Polkadot Hub can:
+- Calling Rust or C++ libraries from Solidity
+- Using Polkadot native assets
+- Accessing Polkadot native functionality via precompiles
 
-- Communicate seamlessly with existing parachains
-- Bridge and interact with other EVM-compatible chains
-- Leverage XCM (Cross-Consensus Messaging) as a native feature, not an afterthought
-- Build once, and scale everywhere—across the Polkadot ecosystem and beyond`,
+If your project leans on these features, choose the PVM Smart Contracts track.`,
   },
   {
     label: "Who is organizing this hackathon?",
@@ -91,6 +90,7 @@ You do not need prior Polkadot experience.`,
 
 - OpenGuild's Discord help channels
 - Polkadot Hackathon Telegram chat
+- Polkadot Developer Support Telegram channel
 - Weekly office hours
 - Direct mentor feedback through your preferred platform.
 - Community AMAs`,

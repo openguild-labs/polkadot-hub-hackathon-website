@@ -77,15 +77,17 @@
 
       <!-- Description -->
       <p class="lg:text-lg max-w-[400px]">
-        A 6-week online hackathon designed to discover and accelerate the most
-        promising Web3 builders on Polkadot Hub.
+        A 4-week online hackathon to celebrate Solidity coming to Polkadot and
+        discover the next generation of smart contract builders.
       </p>
 
       <!-- Action Buttons -->
       <div class="flex items-stretch gap-4 mb-4!">
         <div class="flex flex-col sm:flex-row gap-4 max-sm:flex-3">
           <UButton
-            to="#explore"
+            to="https://dorahacks.io/hackathon/polkadot-solidity-hackathon/detail"
+            target="_blank"
+            rel="noopener noreferrer"
             color="neutral"
             variant="solid"
             class="grow w-full bg-black! text-white! hover:bg-gray-800!"
